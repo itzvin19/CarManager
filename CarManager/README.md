@@ -108,13 +108,15 @@ Se incluye una colección de Postman en el repositorio:
 
 ## 📦 Endpoints principales
 
-| Método | Endpoint       | Descripción         |
-| ------ | -------------- | ------------------- |
-| GET    | /api/cars      | Listar autos        |
-| GET    | /api/cars/{id} | Obtener auto por ID |
-| POST   | /api/cars      | Crear nuevo auto    |
-| PUT    | /api/cars/{id} | Actualizar auto     |
-| DELETE | /api/cars/{id} | Eliminar auto       |
+| Método | Endpoint               | Descripción                         |
+|--------|------------------------|-------------------------------------|
+| GET    | /api/cars              | Listar autos                        |
+| GET    | /api/cars/{id}         | Obtener auto por ID                 |
+| GET    | /api/cars/dashboard    | Obtener insights de los autos       |
+| GET    | /api/cars/categories   | Obtener categorías de autos         |
+| POST   | /api/cars              | Crear un nuevo auto                 |
+| PUT    | /api/cars/{id}         | Actualizar un auto existente        |
+| DELETE | /api/cars/{id}         | Eliminar un auto                    |
 
 ---
 
