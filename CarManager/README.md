@@ -54,7 +54,7 @@ Ejemplo:
 
 ```
 git clone https://github.com/itzvin19/CarManager
-cd tu-repo
+cd CarManager
 ```
 
 2. Restaurar dependencias:
