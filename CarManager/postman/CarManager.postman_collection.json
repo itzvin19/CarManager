@@ -1,0 +1,621 @@
+{
+  "info": {
+    "_postman_id": "1f4494c9-3d21-4a99-871e-bb093fb6572a",
+    "name": "CarManager",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "42745081"
+  },
+  "item": [
+    {
+      "name": "api",
+      "item": [
+        {
+          "name": "cars",
+          "item": [
+            {
+              "name": "{id}",
+              "item": [
+                {
+                  "name": "/api/cars/:id",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/cars/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "cars",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "5733"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/cars/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "cars",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "5733"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/cars/:id",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "multipart/form-data"
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "Image",
+                          "type": "file",
+                          "value": null
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/cars/:id?Brand=string&Year=string&CarTypeId=1344305932&Model=string&Seats=1344305932&Color=string&Price=7823.088127070435",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "cars",
+                        ":id"
+                      ],
+                      "query": [
+                        {
+                          "key": "Brand",
+                          "value": "string"
+                        },
+                        {
+                          "key": "Year",
+                          "value": "string"
+                        },
+                        {
+                          "key": "CarTypeId",
+                          "value": "1344305932"
+                        },
+                        {
+                          "key": "Model",
+                          "value": "string"
+                        },
+                        {
+                          "key": "Seats",
+                          "value": "1344305932"
+                        },
+                        {
+                          "key": "Color",
+                          "value": "string"
+                        },
+                        {
+                          "key": "Price",
+                          "value": "7823.088127070435"
+                        }
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "5733"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "multipart/form-data"
+                          }
+                        ],
+                        "body": {
+                          "mode": "formdata",
+                          "formdata": [
+                            {
+                              "key": "Image",
+                              "type": "file",
+                              "src": []
+                            }
+                          ]
+                        },
+                        "url": {
+                          "raw": "{{baseUrl}}/api/cars/:id?Brand=string&Year=string&CarTypeId=1344305932&Model=string&Seats=1344305932&Color=string&Price=7823.088127070435",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "cars",
+                            ":id"
+                          ],
+                          "query": [
+                            {
+                              "key": "Brand",
+                              "value": "string"
+                            },
+                            {
+                              "key": "Year",
+                              "value": "string"
+                            },
+                            {
+                              "key": "CarTypeId",
+                              "value": "1344305932"
+                            },
+                            {
+                              "key": "Model",
+                              "value": "string"
+                            },
+                            {
+                              "key": "Seats",
+                              "value": "1344305932"
+                            },
+                            {
+                              "key": "Color",
+                              "value": "string"
+                            },
+                            {
+                              "key": "Price",
+                              "value": "7823.088127070435"
+                            }
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "5733"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/cars/:id",
+                  "request": {
+                    "method": "DELETE",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/cars/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "cars",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "5733"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "DELETE",
+                        "header": [],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/cars/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "cars",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "5733"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "dashboard",
+              "item": [
+                {
+                  "name": "/api/cars/dashboard",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/cars/dashboard",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "cars",
+                        "dashboard"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/cars/dashboard",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "cars",
+                            "dashboard"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "categories",
+              "item": [
+                {
+                  "name": "/api/cars/categories",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/cars/categories",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "cars",
+                        "categories"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/cars/categories",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "cars",
+                            "categories"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "/api/cars",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "multipart/form-data"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "Image",
+                      "type": "file",
+                      "value": null
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/cars?Brand=string&Year=string&Model=string&CarTypeId=1344305932&Seats=1344305932&Color=string&Price=7823.088127070435",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "cars"
+                  ],
+                  "query": [
+                    {
+                      "key": "Brand",
+                      "value": "string"
+                    },
+                    {
+                      "key": "Year",
+                      "value": "string"
+                    },
+                    {
+                      "key": "Model",
+                      "value": "string"
+                    },
+                    {
+                      "key": "CarTypeId",
+                      "value": "1344305932"
+                    },
+                    {
+                      "key": "Seats",
+                      "value": "1344305932"
+                    },
+                    {
+                      "key": "Color",
+                      "value": "string"
+                    },
+                    {
+                      "key": "Price",
+                      "value": "7823.088127070435"
+                    }
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "OK",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "multipart/form-data"
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "Image",
+                          "type": "file",
+                          "src": []
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/cars?Brand=string&Year=string&Model=string&CarTypeId=1344305932&Seats=1344305932&Color=string&Price=7823.088127070435",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "cars"
+                      ],
+                      "query": [
+                        {
+                          "key": "Brand",
+                          "value": "string"
+                        },
+                        {
+                          "key": "Year",
+                          "value": "string"
+                        },
+                        {
+                          "key": "Model",
+                          "value": "string"
+                        },
+                        {
+                          "key": "CarTypeId",
+                          "value": "1344305932"
+                        },
+                        {
+                          "key": "Seats",
+                          "value": "1344305932"
+                        },
+                        {
+                          "key": "Color",
+                          "value": "string"
+                        },
+                        {
+                          "key": "Price",
+                          "value": "7823.088127070435"
+                        }
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "text",
+                  "header": [],
+                  "cookie": [],
+                  "body": ""
+                }
+              ]
+            },
+            {
+              "name": "/api/cars",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/api/cars?Page=5733&PageSize=5733&Year=string&Brand=string&Model=string&Color=string&Seats=string",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "cars"
+                  ],
+                  "query": [
+                    {
+                      "key": "Page",
+                      "value": "5733"
+                    },
+                    {
+                      "key": "PageSize",
+                      "value": "5733"
+                    },
+                    {
+                      "key": "Year",
+                      "value": "string"
+                    },
+                    {
+                      "key": "Brand",
+                      "value": "string"
+                    },
+                    {
+                      "key": "Model",
+                      "value": "string"
+                    },
+                    {
+                      "key": "Color",
+                      "value": "string"
+                    },
+                    {
+                      "key": "Seats",
+                      "value": "string"
+                    }
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "OK",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/cars?Page=5733&PageSize=5733&Year=string&Brand=string&Model=string&Color=string&Seats=string",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "cars"
+                      ],
+                      "query": [
+                        {
+                          "key": "Page",
+                          "value": "5733"
+                        },
+                        {
+                          "key": "PageSize",
+                          "value": "5733"
+                        },
+                        {
+                          "key": "Year",
+                          "value": "string"
+                        },
+                        {
+                          "key": "Brand",
+                          "value": "string"
+                        },
+                        {
+                          "key": "Model",
+                          "value": "string"
+                        },
+                        {
+                          "key": "Color",
+                          "value": "string"
+                        },
+                        {
+                          "key": "Seats",
+                          "value": "string"
+                        }
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "text",
+                  "header": [],
+                  "cookie": [],
+                  "body": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "/"
+    }
+  ]
+}
